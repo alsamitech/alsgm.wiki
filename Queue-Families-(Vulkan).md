@@ -7,4 +7,4 @@ Event>|event3|event2|event1|>EventParser>EventCallback
 A queue family is just a kind of queue.
 
 Think about it like this:
-Think of a Queue families as a set or array of queues. 
+Think of Queue families as a set or array of queues. 
